@@ -8,7 +8,7 @@ These are Python projects for implementing linear algebra ideas.
              
 2. Ski Hill Problems
        ski_hill_examples.ipynb
-       ()
+       (https://github.com/ozoverzealous/LinearAlgebra/blob/main/ski_hill_examples.ipynb)
 
 3. Graham Schmidt Process
        GrahamSchmidt.ipynb
